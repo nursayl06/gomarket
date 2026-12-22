@@ -7,6 +7,10 @@
 
 A production-ready e-commerce application built with Go (REST + gRPC backend) and React (web frontend).
 
+> **Based on [GoShop](https://github.com/quangdangfit/goshop)** by quangdangfit (MIT).
+> The Go backend (REST + gRPC, PostgreSQL, Redis, tests) comes from the original project.
+> My changes: rebranding to GoMarket and a redesigned React + Tailwind frontend.
+
 ## Architecture
 
 The application runs two servers concurrently (backend) plus a React web frontend:
